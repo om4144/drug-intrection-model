@@ -1,0 +1,11 @@
+drug_a,smiles_a,drug_b,smiles_b,severity,mechanism
+Aspirin,CC(=O)OC1=CC=CC=C1C(=O)O,Warfarin,CC(=O)CC(c1ccccc1)C1=C(O)c2ccccc2OC1=O,severe,Compounded bleeding risk via independent antiplatelet and anticoagulant pathways
+Ibuprofen,CC(C)Cc1ccc(cc1)C(C)C(=O)O,Warfarin,CC(=O)CC(c1ccccc1)C1=C(O)c2ccccc2OC1=O,severe,NSAID protein-binding displacement raises free warfarin concentration
+Simvastatin,CCC(C)(C)C(=O)OC1CC(C)C=C2C=CC(C)C(CCC3CC(O)CC(=O)O3)C12,Clarithromycin,CCC1OC(=O)C(C)C(OC2CC(C)(OC)C(O)C(C)O2)C(C)C(OC3OC(C)CC(N(C)C)C3O)C(C)(O)CC(C)C(=O)C(C)C(O)C1(C)O,severe,CYP3A4 inhibition raises statin plasma levels
+Sildenafil,CCCc1nn(C)c2c1nc(nc2=O)c1cc(ccc1OCC)S(=O)(=O)N1CCN(C)CC1,Nitroglycerin,C(C(CO[N+](=O)[O-])O[N+](=O)[O-])O[N+](=O)[O-],severe,Additive nitric oxide/cGMP pathway causes severe hypotension
+Sertraline,CNC1CCC(c2ccc(Cl)c(Cl)c2)c2ccccc12,Phenelzine,NNCCc1ccccc1,severe,Excess synaptic serotonin risking serotonin syndrome
+Digoxin,CC1OC(OC2C(O)CC3(C)C(CCC4C3CCC3(C)C(C5=CC(=O)OC5)CCC43O)C2)CC(O)C1O,Amiodarone,CCCCc1oc2ccccc2c1C(=O)c1cc(I)c(OCCN(CC)CC)c(I)c1,severe,P-glycoprotein inhibition raises digoxin plasma concentration
+Metronidazole,CC1=NC=C(N1CCO)[N+](=O)[O-],Warfarin,CC(=O)CC(c1ccccc1)C1=C(O)c2ccccc2OC1=O,moderate,CYP2C9 inhibition slows warfarin metabolism
+Ciprofloxacin,OC(=O)c1cn(C2CC2)c2cc(N3CCNCC3)c(F)cc2c1=O,Theophylline,CN1C(=O)C2=C(N=CN2)N(C)C1=O,moderate,CYP1A2 inhibition reduces theophylline clearance
+Lisinopril,NCCCCC(NC(CCc1ccccc1)C(=O)O)C(=O)N1CCCC1C(=O)O,Metformin,CN(C)C(=N)NC(=N)N,safe,No significant documented pharmacokinetic interaction
+Paracetamol,CC(=O)Nc1ccc(O)cc1,Ibuprofen,CC(C)Cc1ccc(cc1)C(C)C(=O)O,safe,Distinct mechanisms with no significant pharmacokinetic overlap
